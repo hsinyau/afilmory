@@ -1,8 +1,8 @@
 {
-  "name": "Innei's Afilmory",
-  "title": "Innei's Afilmory",
-  "description": "Capturing beautiful moments in life, documenting daily warmth and emotions through my lens.",
-  "url": "https://afilmory.innei.in/",
+  "name": "Hsinyau's Photos",
+  "title": "Hsinyau's Photos",
+  "description": "Seizing lovely life moments, documenting plain warmth and real emotions through every photo.",
+  "url": "https://photos.hsinyau.com",
   "accentColor": "#86c9ae",
   "viewer": {
     "regions": {
@@ -11,13 +11,13 @@
     }
   },
   "author": {
-    "name": "Innei",
-    "url": "https://innei.in/",
-    "avatar": "https://cdn.jsdelivr.net/gh/Innei/static@master/avatar.png"
+    "name": "Hsinyau",
+    "url": "https://hsinyau.com",
+    "avatar": "https://hsinyau.com/image/avatar.jpg"
   },
   "social": {
-    "github": "",
-    "twitter": ""
+    "github": "hsinyau",
+    "twitter": "hsinyau_zz"
   },
   "feed": {
     "folo": {
