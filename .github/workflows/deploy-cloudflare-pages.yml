@@ -19,7 +19,7 @@ concurrency:
 env:
   CLOUDFLARE_PROJECT_NAME: afilmory-web
   S3_REGION: ${{ vars.S3_REGION || 'auto' }}
-  S3_ENDPOINT: ${{ vars.S3_ENDPOINT || 'https://e68c7dce80df20ff5802b9ac36f1eab6.r2.cloudflarestorage.com' }}
+  S3_ENDPOINT: ${{ vars.S3_ENDPOINT || 'https://6e8ff968a36cb0da22f83e7e7fd242cf.r2.cloudflarestorage.com' }}
   S3_BUCKET_NAME: ${{ vars.S3_BUCKET_NAME || 'afilmory-photos' }}
   S3_PREFIX: ${{ vars.S3_PREFIX }}
   S3_CUSTOM_DOMAIN: ${{ vars.S3_CUSTOM_DOMAIN || 'https://assets.photos.hsinyau.com' }}
